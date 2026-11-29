@@ -1,0 +1,12 @@
+class Solution {
+public:
+    uint32_t reverseBits(uint32_t n) {
+        uint32_t result;
+        for (int i = 0; i < 32; i++) {
+            result = result >> 1;
+            result |= (n & (1u << 31));
+            n = n << 1;
+        }
+        return result;
+    }
+};
